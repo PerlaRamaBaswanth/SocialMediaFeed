@@ -2,8 +2,6 @@
 //  SocialMediaFeedApp.swift
 //  SocialMediaFeed
 //
-//  Created by ZODOCTOR on 06/08/25.
-//
 
 import SwiftUI
 
